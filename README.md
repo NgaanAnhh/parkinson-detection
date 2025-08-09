@@ -20,13 +20,13 @@
 
 
 ## 3. Cấu trúc repository
-.
+```
 ├── streammlit.ipynb # Notebook triển khai ứng dụng Streamlit
 ├── SVM_(4).ipynb # Notebook huấn luyện mô hình SVM
-├── README.md # File mô tả project
+├── README.md 
 └── data/
 └── parkinsons.data # Dataset Parkinson
-
+```
 ## 4. Cài đặt và chạy
 ### 4.1. Yêu cầu
 - Python 3.x
